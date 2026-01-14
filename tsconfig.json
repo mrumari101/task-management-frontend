@@ -1,0 +1,30 @@
+{
+  "extends": "./.nuxt/tsconfig.app.json",
+  "compilerOptions": {
+    "types": ["@types/node", "nuxt"],
+    "strict": true,
+    "moduleResolution": "node",
+    "esModuleInterop": true,
+    "resolveJsonModule": true,
+    "skipLibCheck": true
+  },
+  "exclude": ["node_modules", ".nuxt", "dist"]
+}
+//{
+//  // https://nuxt.com/docs/guide/concepts/typescript
+//  "files": [],
+//  "references": [
+//    {
+//      "path": "./.nuxt/tsconfig.app.json"
+//    },
+//    {
+//      "path": "./.nuxt/tsconfig.server.json"
+//    },
+//    {
+//      "path": "./.nuxt/tsconfig.shared.json"
+//    },
+//    {
+//      "path": "./.nuxt/tsconfig.node.json"
+//    }
+//  ]
+//}
